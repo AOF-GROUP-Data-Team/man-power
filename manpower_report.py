@@ -46,7 +46,7 @@ CLASSIC = {
     "B16": "BDRUH", "B17": "QRRUH", "B18": "TKRUH", "B19": "MURUH", "B21": "KRRUH",
     "B22": "OBJED", "B23": "SLAHS", "B24": "SFJED", "B25": "RWAHS", "B26": "HAJED",
     "B27": "SARUH", "B28": "MAJED", "B30": "QARUH", "B31": "ANRUH", "B32": "FYJED",
-    "B33": "HIRJED", "B34": "URRUH", "B35": "IRRUH", "B36": "PSJED", "B37": "SHWMAK",
+    "B33": "HIRJED", "B34": "URRUH", "B35": "IRRUH", "B36": "PSJED", "B37": "SHWMAK", "B43": "JNMAK",
     "B38": "UHDMM", "B39": "HSRUH", "B40": "MZDMM",  "B41": "AQKBR",  "B42": "KFJUB",
 }
 GARATIS = {
